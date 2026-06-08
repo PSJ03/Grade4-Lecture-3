@@ -1,0 +1,81 @@
+/* section p {
+  color: blue;
+} /*모든 <p> 태그의 색을 파란색으로 만듬 = 하위 선택자 */
+/* section,
+p {
+  color: blue;
+} <section> 태그 및 <p> 태그를 모두 파란색으로 만듬 */
+section > p {
+  color: blue;
+} /*<section> 태그의 직계 자식 선택자인 <p> 태그만 파란색으로 만듬.
+<div> 태그 내의 손자 선택자에겐 영향 X = 자식 선택자 */
+
+h1 + p {
+  background-color: yellow;
+} /*같은 부모를 가진 형제들 중 첫번째 동생 요소에만 적용됨. = 인접 형제 선택자 */
+
+h1 ~ p {
+  font-size: 30px;
+} /* 모든 형제 요소들에 스타일을 적용시킴 = 형제 선택자 */
+
+a[href] {
+  background-color: yellow;
+  border: 1px solid grey;
+}
+a[href='https://www.naver.com'] {
+  background-color: blueviolet;
+  border: 1px solid grey;
+}
+
+a[class='menu3'][target='_blank'] {
+  font-size: 30px;
+}
+
+[class~='button'] {
+  border-radius: 10px;
+  background-color: aquamarine;
+  font-size: 35px;
+}
+
+a[href*='w3'] {
+  background-color: blue;
+  color: white;
+}
+
+a[href*='www'] {
+  font-weight: bolder;
+}
+
+/* a[href*='joongbu']:visited {
+  color: blue;
+  background-color: aqua;
+} */
+
+a[href*='joongbu']:hover {
+  color: blue;
+  background-color: aqua;
+}
+
+a[href*='joongbu']:active {
+  color: red;
+  background-color: aqua;
+}
+
+a[href*='joongbu']:link {
+  color: yellow;
+  background-color: aqua;
+}
+
+a[href*='joongbu']:focus {
+  color: green;
+  background-color: aqua;
+}
+
+li.new::before {
+  content: 'New!!!';
+  font-size: x-small;
+  padding: 2px 4px;
+  margin: 0 10px;
+  background-color: red;
+  color: white;
+}

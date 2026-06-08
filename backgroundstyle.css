@@ -1,0 +1,53 @@
+#container {
+  background-color: aquamarine;
+  /* background-image: url('img/tree.jpg'); */
+  background-image: url('img/antena.gif');
+  height: 2000px;
+  padding: 148px;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: scroll;
+}
+
+.desc {
+  border: 3px dotted black;
+  margin: 10px;
+  padding: 10px;
+  width: 400px;
+  height: 300px;
+}
+
+#clip-border {
+  /* background-color: blueviolet;
+  background-clip: border-box;
+  background-image: url(img/mini-planet.webp);
+  background-size: 100% 100%; */
+  background: repeating-linear-gradient(yellow, red 20px);
+}
+
+#clip-padding {
+  /* background-color: brown;
+  background-clip: padding-box; */
+  background: radial-gradient(circle at 20% 20%, white, yellow, blue, red);
+}
+
+#clip-content {
+  /* background-color: cadetblue;
+  background-clip: content-box; */
+  /* background: blue; */
+  /* background: linear-gradient(to right bottom, blue, white); */
+  /* background: linear-gradient(45deg, blue, white); */
+  background: linear-gradient(to bottom, red, white, 50%, blue);
+}
+
+ul {
+  list-style-type: none;
+  margin-left: -30px;
+  color: white;
+}
+
+li {
+  background-image: url(img/antena.gif);
+  background-repeat: no-repeat;
+  background-position: left center;
+}

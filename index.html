@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .inner {
+        color: red;
+        font-weight: bolder;
+      }
+      #bgb {
+        background-color: blue;
+      }
+      #container {
+        width: 500px;
+        margin: 10px auto;
+        padding: 10px;
+        border: 2px dashed rgb(200, 46, 46);
+        color: white;
+      }
+    </style>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="first">
+      <p id="bgb">Hello World</p>
+    </div>
+    <p style="color: blue; font-size: larger">CSS 테스트 1 - 인라인 스타일</p>
+    <p class="inner">css 테스트 2 - 내부 스타일 시트</p>
+    <p class="outer" id="outer1" style="color: chartreuse">
+      css 테스트 3 - 외부 스타일 시트
+    </p>
+
+    <h1 class="inner">제목</h1>
+    <div id="container">
+      <p id="bgb">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iure
+        dignissimos magnam nisi recusandae, officiis natus quos tempore
+        doloribus deserunt. Illo, ab consequuntur odio sed beatae et facere
+        asperiores culpa qui!
+      </p>
+    </div>
+    <div class="first">
+      <p>1st</p>
+      <div class="second">
+        <p>2nd</p>
+        <div class="third">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nisi minima,
+          vitae ipsa quibusdam aliquam perspiciatis dolores officiis harum vel
+          aspernatur quo illum quos enim incidunt natus similique recusandae
+          saepe. Dolor!
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

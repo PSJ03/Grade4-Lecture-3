@@ -1,0 +1,32 @@
+.font {
+  font-family: 'Sansita Swashed', system-ui;
+  font-size: 200%;
+  font-style: oblique;
+  font-weight: 400;
+  color: hsla(203, 55%, 57%, 0.765);
+  text-align: center;
+  line-height: 1;
+  text-decoration: underline;
+  text-shadow: 5px -5px 20px cyan;
+  text-transform: capitalize;
+  letter-spacing: 0.5rem;
+  word-spacing: 1rem;
+}
+
+.ul {
+  /* list-style-type: none; */
+  list-style-image: url(/img/check.png);
+}
+
+#example1 {
+  caption-side: bottom;
+  border-collapse: separate;
+  border-style: dashed;
+  border: 1px solid blue;
+}
+
+td,
+th {
+  border: 1px dotted red;
+  border-collapse: collapse;
+}
